@@ -1,1 +1,1 @@
-Welcome to the syriac-corpus-app wiki!
+**Introduction:** This document is a collection of notes, scripts, workflows and other technical reference materials for the behind the scenes work of Syriaca.org. Editors and technical collaborators are encouraged to document common practices here for reference. Most users and even most editors, however, will not need this information. If you are looking for more general documentation about Syriaca.org please see [http://syriaca.org/documentation](http://syriaca.org/documentation) instead.
