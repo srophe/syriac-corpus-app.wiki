@@ -3,10 +3,10 @@
     <div class="container">
     <div class="row">
         <div class="col-md-8">
-<p>Syriaca.org uses <a href="http://www.w3schools.com/css/css3_fonts.asp">CSS3 Web Fonts</a> to display Syriac fonts. This allows users to view the correct Syriac fonts
-when viewing Syriaca.org content, without requiring any font installations. 
+<p>The Digital Syriac Corpus uses <a href="http://www.w3schools.com/css/css3_fonts.asp">CSS3 Web Fonts</a> to display Syriac fonts. This allows users to view the correct Syriac fonts
+when viewing Corpus content, without requiring any font installations. 
 </p>
-<p>If you would like to work with Syriaca.org content offline it may still be necessary to install Syriac fonts. 
+<p>If you would like to work with Digital Syriac Corpus content offline it may still be necessary to install Syriac fonts. 
 Please follow the steps below to install fonts locally. </p>
 <!--
             <p>If you cannot see Syriac text below, your device is not displaying Syriac properly:</p>
@@ -25,8 +25,8 @@ Please follow the steps below to install fonts locally. </p>
 -->
             <h2>Recommended Web Browsers</h2>
             <p>
-                Syriaca.org is best viewed using either the <a href="http://www.mozilla.org/en-US/firefox/new/">Firefox</a> or 
-                <a href="https://www.google.com/intl/en/chrome/browser/">Chrome</a> browsers. Please try Syriaca.org in one of these recommended browsers to see if your problem persists before proceeding to the solutions below.                
+                Digital Syriac Corpus is best viewed using either the <a href="http://www.mozilla.org/en-US/firefox/new/">Firefox</a> or 
+                <a href="https://www.google.com/intl/en/chrome/browser/">Chrome</a> browsers. Please try viewing Digital Syriac Corpus in one of these recommended browsers to see if your problem persists before proceeding to the solutions below.                
             </p>
             <h2>Installing Fonts and OS Compatibility</h2>
             <dl>
@@ -34,7 +34,7 @@ Please follow the steps below to install fonts locally. </p>
                 <dd>Common Solution: Install <a href="http://www.bethmardutho.org/index.php/resources/fonts.html">fonts</a>
                 </dd>
                 <dd>If you cannot view Syriac characters you likely need to install a unicode Syriac font 
-                    (the Mac OS does not come with any Syriac fonts). Syriaca.org recommends you install the 
+                    (the Mac OS does not come with any Syriac fonts). Digital Syriac Corpus recommends you install the 
                     Meltho family of Fonts available free from <a href="http://www.bethmardutho.org/index.php/resources/fonts.html">Beth Mardutho</a>. 
                     We recommend you install at least Estrangelo Edessa, though you may wish to install all the fonts.</dd>
                 <dd class="well well-small">
@@ -62,7 +62,7 @@ Please follow the steps below to install fonts locally. </p>
                 <dt>Linux</dt>
                 <dd>Common Solution: Install <a href="http://www.bethmardutho.org/index.php/resources/fonts.html">fonts</a>
                 </dd>
-                <dd>Syriac can be supported on some distributions of the Linux operating system. If you cannot view Syriac characters you likely need to install a unicode Syriac font. Syriaca.org recommends you install the Meltho family of Fonts available free from <a href="http://www.bethmardutho.org/index.php/resources/fonts.html">Beth Mardutho</a>. Notes: We recommend you install at least Estrangelo Edessa, though you may wish to install all the fonts.</dd>
+                <dd>Syriac can be supported on some distributions of the Linux operating system. If you cannot view Syriac characters you likely need to install a unicode Syriac font. Digital Syriac Corpus recommends you install the Meltho family of Fonts available free from <a href="http://www.bethmardutho.org/index.php/resources/fonts.html">Beth Mardutho</a>. Notes: We recommend you install at least Estrangelo Edessa, though you may wish to install all the fonts.</dd>
             </dl>
             <div>
                 <a href="#feedback" data-toggle="modal">Feedback?</a>
