@@ -2,7 +2,7 @@
 
 ***
 Individual texts can easily be viewed, copied, or downloaded in a number of formats:
-1. [Copy Text](#1.-copy-text)
+1. [Copy Text](#1-copy-text)
 2. Print/Export to PDF
 3. View TEI
 3. Download plain text (.txt)
