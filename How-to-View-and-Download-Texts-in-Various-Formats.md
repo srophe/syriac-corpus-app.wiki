@@ -3,9 +3,9 @@
 ***
 Individual texts can easily be viewed, copied, or downloaded in a number of formats:
 1. [Copy Text](#1-copy-text)
-2. Print/Export to PDF
-3. View TEI
-3. Download plain text (.txt)
+2. [Print/Export to PDF](#2-printexport-to-pdf)
+3. [View TEI](#3-view-tei)
+3. [Download plain text](#4-download-plain-text)
 
 Each of these options can be easily accessed from the menu of buttons found at the top-right of every text in the corpus:
 ![buttons](https://github.com/srophe/syriac-corpus-app/blob/master/resources/img/button_bar.png)
