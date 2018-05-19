@@ -1,4 +1,4 @@
-# Downloading Texts from the Corpus
+# Downloading, Copying, and Viewing Texts from the Corpus
 
 ***
 Individual texts can easily be viewed, copied, or downloaded in a number of formats:
